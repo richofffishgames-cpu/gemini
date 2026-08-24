@@ -1,0 +1,6 @@
+{
+  "name": "Hybrid AGI VRE Control Center",
+  "description": "Advanced Verifiable Reasoning Engine, Autonomous Self-Recompilation, and Distributed Epistemic Swarm Consensus Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
